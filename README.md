@@ -93,6 +93,9 @@ app/
 - **Knowledge graph**: NetworkX + PyVis
 - **API**: FastAPI
 - **UI**: Streamlit
+## Demo
+![GraphRAG Demo](screenshot.png)
+<img width="1875" height="989" alt="image" src="https://github.com/user-attachments/assets/6b117c08-9807-4932-909a-90bd40b71daa" />
 
 ## License
 MIT
