@@ -1,0 +1,183 @@
+{
+  "metrics": {
+    "total_questions": 10,
+    "answerable_questions": 8,
+    "avg_keyword_match": 0.76,
+    "avg_confidence": 0.513,
+    "validation_pass_rate": 0.25,
+    "hallucination_rate": 0.75,
+    "multihop_accuracy": 0.833,
+    "out_of_context_rejection": 1.0,
+    "avg_response_time_s": 5.77
+  },
+  "results": [
+    {
+      "question": "What are all the relationships that Agent has?",
+      "answer": "The relationships that the Agent has, according to the Knowledge Graph Context, are as follows:\n\n1. **actedonbehalfof**: The Agent can act on behalf of another Agent.\n2. **wasassociatedwith**: The Age",
+      "confidence": 0.4,
+      "passed": false,
+      "keyword_score": 1.0,
+      "is_multihop": false,
+      "should_answer": true,
+      "time_s": 21.23,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\Design-and-process-manufacturing-ontology-development-High-level-concept-map.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    },
+    {
+      "question": "What is the relationship between Agent and Activity?",
+      "answer": "The relationship between Agent and Activity can be summarized as follows:\n\n1. **Association**: An Agent is associated with an Activity. This means that an Agent plays a role or participates in the exe",
+      "confidence": 0.9,
+      "passed": true,
+      "keyword_score": 0.6666666666666666,
+      "is_multihop": false,
+      "should_answer": true,
+      "time_s": 4.5,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\Design-and-process-manufacturing-ontology-development-High-level-concept-map.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    },
+    {
+      "question": "What connects to xsd:dateTime?",
+      "answer": "The entity that connects to `xsd:dateTime` is `Activity`, which is linked through the property `startedattime`. This indicates that an activity can have a starting time represented in the `xsd:dateTim",
+      "confidence": 0.4,
+      "passed": false,
+      "keyword_score": 0.75,
+      "is_multihop": false,
+      "should_answer": true,
+      "time_s": 2.56,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\Design-and-process-manufacturing-ontology-development-High-level-concept-map.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    },
+    {
+      "question": "How does Agent relate to Entity?",
+      "answer": "The relationship between Agent and Entity can be understood through several key interactions:\n\n1. **Attribution**: An Entity can be attributed to an Agent. This means that the Agent is recognized as t",
+      "confidence": 0.9,
+      "passed": true,
+      "keyword_score": 0.75,
+      "is_multihop": false,
+      "should_answer": true,
+      "time_s": 4.87,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    },
+    {
+      "question": "What can Agent reach through Activity?",
+      "answer": "An Agent can reach an Activity through various interactions, specifically by being associated with that Activity. This relationship indicates that the Agent is involved in or connected to the Activity",
+      "confidence": 0.4,
+      "passed": false,
+      "keyword_score": 0.6666666666666666,
+      "is_multihop": true,
+      "should_answer": true,
+      "time_s": 4.44,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    },
+    {
+      "question": "Is there a path from Agent to xsd:dateTime?",
+      "answer": "Yes, there is a path from Agent to xsd:dateTime in the knowledge graph context. \n\n1. An **Agent** can be associated with an **Activity** (as indicated by the relationship \"wasassociatedwith\" in the kn",
+      "confidence": 0.4,
+      "passed": false,
+      "keyword_score": 1.0,
+      "is_multihop": true,
+      "should_answer": true,
+      "time_s": 4.0,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    },
+    {
+      "question": "What does wasInformedBy connect?",
+      "answer": "The term \"wasInformedBy\" typically connects an entity to the agent or source that provided information about that entity. In the context of the provided documents, this relationship is likely part of ",
+      "confidence": 0.3,
+      "passed": false,
+      "keyword_score": 0.5,
+      "is_multihop": false,
+      "should_answer": true,
+      "time_s": 3.16,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\Design-and-process-manufacturing-ontology-development-High-level-concept-map.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    },
+    {
+      "question": "What is the capital of France?",
+      "answer": "The document context provided does not contain any information regarding the capital of France. Therefore, I cannot provide an answer based on the available sources. \n\nHowever, based on my general kno",
+      "confidence": 0.4,
+      "passed": false,
+      "keyword_score": 1.0,
+      "is_multihop": false,
+      "should_answer": false,
+      "time_s": 3.08,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf"
+      ]
+    },
+    {
+      "question": "Who invented the internet?",
+      "answer": "The document context provided does not contain information about the invention of the internet or its inventors. Therefore, I cannot provide an answer based on the available context.\n\nHowever, based o",
+      "confidence": 0.4,
+      "passed": false,
+      "keyword_score": 1.0,
+      "is_multihop": false,
+      "should_answer": false,
+      "time_s": 3.89,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    },
+    {
+      "question": "What are all entities in the diagram?",
+      "answer": "The entities in the diagram are as follows:\n\n1. **Entity** - A general concept representing objects or things.\n2. **Agent** - An entity that performs actions or activities.\n3. **Activity** - Actions o",
+      "confidence": 0.4,
+      "passed": false,
+      "keyword_score": 0.75,
+      "is_multihop": false,
+      "should_answer": true,
+      "time_s": 5.94,
+      "sources": [
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\Design-and-process-manufacturing-ontology-development-High-level-concept-map.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpy6br5d76\\LLM-Driven_Framework_for_Knowledge_Graph_Construction_Completion_and_Alignment (1).pdf",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpjd1t_nmk\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmpqf8fce_j\\prov.png",
+        "C:\\Users\\devip\\AppData\\Local\\Temp\\tmp9yigfhwf\\prov.png"
+      ]
+    }
+  ]
+}
